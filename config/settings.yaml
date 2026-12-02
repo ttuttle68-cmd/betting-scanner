@@ -1,0 +1,13 @@
+mode: sim
+bankroll_start: 1000
+max_daily_exposure: 50
+benchmark_book: draftkings
+require_independent_verification: true
+timestamp_every_quote: true
+odds_api_base: https://api.the-odds-api.com/v4
+regions: us
+odds_format: american
+markets:
+  - h2h
+  - spreads
+  - totals

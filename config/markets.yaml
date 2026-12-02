@@ -1,0 +1,17 @@
+sports:
+  - key: americanfootball_nfl
+    label: NFL
+  - key: americanfootball_ncaaf
+    label: College football
+  - key: basketball_nba
+    label: NBA
+  - key: basketball_ncaab
+    label: College basketball
+  - key: icehockey_nhl
+    label: NHL
+  - key: soccer_epl
+    label: Soccer (EPL)
+  - key: tennis_atp
+    label: Tennis (ATP)
+  - key: baseball_mlb
+    label: MLB (in season)
